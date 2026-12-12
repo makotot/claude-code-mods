@@ -1,0 +1,10 @@
+{
+  "name": "render-mermaid",
+  "version": "0.1.0",
+  "description": "Draw the Mermaid diagrams of the latest message in a side pane, as text",
+  "author": {
+    "name": "makotot"
+  },
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}

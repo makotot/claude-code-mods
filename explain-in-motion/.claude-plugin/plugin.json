@@ -1,0 +1,10 @@
+{
+  "name": "explain-in-motion",
+  "version": "0.1.0",
+  "description": "Play hard-to-grasp explanations as animations in a side pane (flow, stages, timeline, stack, state, git)",
+  "author": {
+    "name": "makotot"
+  },
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}

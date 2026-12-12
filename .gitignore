@@ -1,0 +1,7 @@
+# Written by Claude Code when it loads a mod
+*/.claude-plugin/types/
+*/tsconfig.json
+
+# The uncropped recordings from docs/*.tape
+docs/*-raw.gif
+docs/*-raw.png

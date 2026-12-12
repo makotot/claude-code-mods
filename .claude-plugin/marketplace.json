@@ -1,0 +1,21 @@
+{
+  "name": "claude-code-mods",
+  "owner": {
+    "name": "makotot"
+  },
+  "metadata": {
+    "description": "Mods for Claude Code"
+  },
+  "plugins": [
+    {
+      "name": "explain-in-motion",
+      "source": "./explain-in-motion",
+      "description": "Play hard-to-grasp explanations as animations in a side pane (flow, stages, timeline, stack, state, git)"
+    },
+    {
+      "name": "render-mermaid",
+      "source": "./render-mermaid",
+      "description": "Draw the Mermaid diagrams of the latest message in a side pane, as text"
+    }
+  ]
+}
